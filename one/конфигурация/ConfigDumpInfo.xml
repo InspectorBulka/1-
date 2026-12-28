@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Номенклатура" id="4a673bba-b9d8-4267-bbc8-436a04cc808f" configVersion="eccf27831d02f14982964907682e64fb00000000">
+			<Metadata name="Catalog.Номенклатура.Attribute.ВидНоменклатуры" id="3987261a-428e-430a-937a-3396c2a502f2"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.Цвет" id="7bde7b02-f6a0-4d30-a86e-6585c24c91fd"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ПолноеНаименование" id="d6de436c-8dc7-4187-80a8-f3367d10b904"/>
+		</Metadata>
+		<Metadata name="Configuration.Конфигурация" id="f7e93723-be0c-4969-9eaa-1e1f98fdaff2" configVersion="97271efe3e8e514483eee4eb0ff4c90e00000000"/>
+		<Metadata name="Enum.ВидНоменклатуры" id="1aeb8b44-ccb8-404c-9e83-d71752ec64a2" configVersion="431af6fb0cbe8c4d848b3b0810e8563200000000">
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.Услуга" id="1a18a574-42f6-4e2e-949e-35b06b321786"/>
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.Товар" id="b871abc4-4e86-4245-8ca8-398bd88cdfbf"/>
+		</Metadata>
+		<Metadata name="Enum.Цвета" id="6da6b24a-eb85-4117-bd7f-ed49f1112625" configVersion="048063b19b905742b2cf2647de70268f00000000">
+			<Metadata name="Enum.Цвета.EnumValue.Фиолетовый" id="33d9518d-020a-44e9-ada2-cd6ff7e4f309"/>
+			<Metadata name="Enum.Цвета.EnumValue.Зеленый" id="5a115606-7a71-40ec-9a1a-d7d9aeded610"/>
+			<Metadata name="Enum.Цвета.EnumValue.Желтый" id="7066c29d-a6c3-4e45-8810-fb1d203e6245"/>
+			<Metadata name="Enum.Цвета.EnumValue.Синий" id="9286d604-ecbc-4021-85d2-85324128fe09"/>
+			<Metadata name="Enum.Цвета.EnumValue.Красный" id="cb11f719-ae37-465f-ad04-31c23985ebc3"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="4b87fcda-2b29-4fd2-bb70-86d14a8b1555" configVersion="183e1bed44c9ab4184021256bdd0a60400000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

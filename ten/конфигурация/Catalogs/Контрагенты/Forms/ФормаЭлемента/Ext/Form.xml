@@ -1,0 +1,324 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ПолноеНаименование" id="7">
+			<DataPath>Объект.ПолноеНаименование</DataPath>
+			<ContextMenu name="ПолноеНаименованиеКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ПолноеНаименованиеРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="ЮрФизЛицо" id="10">
+			<DataPath>Объект.ЮрФизЛицо</DataPath>
+			<ContextMenu name="ЮрФизЛицоКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ЮрФизЛицоРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="АдресФактический" id="13">
+			<DataPath>Объект.АдресФактический</DataPath>
+			<ContextMenu name="АдресФактическийКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="АдресФактическийРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="АдресЮридический" id="16">
+			<DataPath>Объект.АдресЮридический</DataPath>
+			<ContextMenu name="АдресЮридическийКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="АдресЮридическийРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="СтранаРегистрации" id="19">
+			<DataPath>Объект.СтранаРегистрации</DataPath>
+			<ContextMenu name="СтранаРегистрацииКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="СтранаРегистрацииРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="ИНН" id="22">
+			<DataPath>Объект.ИНН</DataPath>
+			<ContextMenu name="ИННКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="ИННРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="КПП" id="25">
+			<DataPath>Объект.КПП</DataPath>
+			<ContextMenu name="КППКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="КППРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<InputField name="ОГРН" id="28">
+			<DataPath>Объект.ОГРН</DataPath>
+			<ContextMenu name="ОГРНКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="ОГРНРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<InputField name="ДополнительнаяИнформация" id="31">
+			<DataPath>Объект.ДополнительнаяИнформация</DataPath>
+			<ContextMenu name="ДополнительнаяИнформацияКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="ДополнительнаяИнформацияРасширеннаяПодсказка" id="33"/>
+		</InputField>
+		<Pages name="Сведения" id="34">
+			<ExtendedTooltip name="СведенияРасширеннаяПодсказка" id="35"/>
+			<ChildItems>
+				<Page name="КонтактнаяИнформацияСтраница" id="36">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Контактная информация</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="КонтактнаяИнформацияСтраницаРасширеннаяПодсказка" id="37"/>
+					<ChildItems>
+						<Table name="КонтактнаяИнформация" id="38">
+							<DataPath>Объект.КонтактнаяИнформация</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="КонтактнаяИнформацияКонтекстноеМеню" id="39"/>
+							<AutoCommandBar name="КонтактнаяИнформацияКоманднаяПанель" id="40"/>
+							<ExtendedTooltip name="КонтактнаяИнформацияРасширеннаяПодсказка" id="41"/>
+							<SearchStringAddition name="КонтактнаяИнформацияСтрокаПоиска" id="42">
+								<AdditionSource>
+									<Item>КонтактнаяИнформация</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КонтактнаяИнформацияСтрокаПоискаКонтекстноеМеню" id="43"/>
+								<ExtendedTooltip name="КонтактнаяИнформацияСтрокаПоискаРасширеннаяПодсказка" id="44"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="КонтактнаяИнформацияСостояниеПросмотра" id="45">
+								<AdditionSource>
+									<Item>КонтактнаяИнформация</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КонтактнаяИнформацияСостояниеПросмотраКонтекстноеМеню" id="46"/>
+								<ExtendedTooltip name="КонтактнаяИнформацияСостояниеПросмотраРасширеннаяПодсказка" id="47"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="КонтактнаяИнформацияУправлениеПоиском" id="48">
+								<AdditionSource>
+									<Item>КонтактнаяИнформация</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="КонтактнаяИнформацияУправлениеПоискомКонтекстноеМеню" id="49"/>
+								<ExtendedTooltip name="КонтактнаяИнформацияУправлениеПоискомРасширеннаяПодсказка" id="50"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="КонтактнаяИнформацияВидКонтактнойИнформации" id="51">
+									<DataPath>Объект.КонтактнаяИнформация.ВидКонтактнойИнформации</DataPath>
+									<DropListButton>true</DropListButton>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Электронная почта</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">Электронная почта</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Телефон</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">Телефон</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Адрес склада</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">Адрес склада</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Адрес офиса</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">Адрес офиса</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Сайт</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">Сайт</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Другое</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:string">Другое</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="КонтактнаяИнформацияВидКонтактнойИнформацииКонтекстноеМеню" id="52"/>
+									<ExtendedTooltip name="КонтактнаяИнформацияВидКонтактнойИнформацииРасширеннаяПодсказка" id="53"/>
+								</InputField>
+								<InputField name="КонтактнаяИнформацияКомментарий" id="54">
+									<DataPath>Объект.КонтактнаяИнформация.Комментарий</DataPath>
+									<ContextMenu name="КонтактнаяИнформацияКомментарийКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="КонтактнаяИнформацияКомментарийРасширеннаяПодсказка" id="56"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="КонтактныеЛицаСтраница" id="57">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Контактные лица</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="КонтактныеЛицаСтраницаРасширеннаяПодсказка" id="58"/>
+					<ChildItems>
+						<Table name="КонтактныеЛица" id="59">
+							<DataPath>Объект.КонтактныеЛица</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="КонтактныеЛицаКонтекстноеМеню" id="60"/>
+							<AutoCommandBar name="КонтактныеЛицаКоманднаяПанель" id="61"/>
+							<ExtendedTooltip name="КонтактныеЛицаРасширеннаяПодсказка" id="62"/>
+							<SearchStringAddition name="КонтактныеЛицаСтрокаПоиска" id="63">
+								<AdditionSource>
+									<Item>КонтактныеЛица</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КонтактныеЛицаСтрокаПоискаКонтекстноеМеню" id="64"/>
+								<ExtendedTooltip name="КонтактныеЛицаСтрокаПоискаРасширеннаяПодсказка" id="65"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="КонтактныеЛицаСостояниеПросмотра" id="66">
+								<AdditionSource>
+									<Item>КонтактныеЛица</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КонтактныеЛицаСостояниеПросмотраКонтекстноеМеню" id="67"/>
+								<ExtendedTooltip name="КонтактныеЛицаСостояниеПросмотраРасширеннаяПодсказка" id="68"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="КонтактныеЛицаУправлениеПоиском" id="69">
+								<AdditionSource>
+									<Item>КонтактныеЛица</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="КонтактныеЛицаУправлениеПоискомКонтекстноеМеню" id="70"/>
+								<ExtendedTooltip name="КонтактныеЛицаУправлениеПоискомРасширеннаяПодсказка" id="71"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="КонтактныеЛицаФИО" id="72">
+									<DataPath>Объект.КонтактныеЛица.ФИО</DataPath>
+									<ContextMenu name="КонтактныеЛицаФИОКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="КонтактныеЛицаФИОРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="КонтактныеЛицаДолжность" id="75">
+									<DataPath>Объект.КонтактныеЛица.Должность</DataPath>
+									<ContextMenu name="КонтактныеЛицаДолжностьКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="КонтактныеЛицаДолжностьРасширеннаяПодсказка" id="77"/>
+								</InputField>
+								<InputField name="КонтактныеЛицаТелефоны" id="78">
+									<DataPath>Объект.КонтактныеЛица.Телефоны</DataPath>
+									<ContextMenu name="КонтактныеЛицаТелефоныКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="КонтактныеЛицаТелефоныРасширеннаяПодсказка" id="80"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="РасчетныеСчетаСтраница" id="81">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Расчетные счета</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="РасчетныеСчетаСтраницаРасширеннаяПодсказка" id="82"/>
+					<ChildItems>
+						<Table name="РасчетныеСчета" id="83">
+							<DataPath>Объект.РасчетныеСчета</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="РасчетныеСчетаКонтекстноеМеню" id="84"/>
+							<AutoCommandBar name="РасчетныеСчетаКоманднаяПанель" id="85"/>
+							<ExtendedTooltip name="РасчетныеСчетаРасширеннаяПодсказка" id="86"/>
+							<SearchStringAddition name="РасчетныеСчетаСтрокаПоиска" id="87">
+								<AdditionSource>
+									<Item>РасчетныеСчета</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РасчетныеСчетаСтрокаПоискаКонтекстноеМеню" id="88"/>
+								<ExtendedTooltip name="РасчетныеСчетаСтрокаПоискаРасширеннаяПодсказка" id="89"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="РасчетныеСчетаСостояниеПросмотра" id="90">
+								<AdditionSource>
+									<Item>РасчетныеСчета</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РасчетныеСчетаСостояниеПросмотраКонтекстноеМеню" id="91"/>
+								<ExtendedTooltip name="РасчетныеСчетаСостояниеПросмотраРасширеннаяПодсказка" id="92"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="РасчетныеСчетаУправлениеПоиском" id="93">
+								<AdditionSource>
+									<Item>РасчетныеСчета</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="РасчетныеСчетаУправлениеПоискомКонтекстноеМеню" id="94"/>
+								<ExtendedTooltip name="РасчетныеСчетаУправлениеПоискомРасширеннаяПодсказка" id="95"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="РасчетныеСчетаБанк" id="96">
+									<DataPath>Объект.РасчетныеСчета.Банк</DataPath>
+									<ContextMenu name="РасчетныеСчетаБанкКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="РасчетныеСчетаБанкРасширеннаяПодсказка" id="98"/>
+								</InputField>
+								<InputField name="РасчетныеСчетаНомерСчета" id="99">
+									<DataPath>Объект.РасчетныеСчета.НомерСчета</DataPath>
+									<ContextMenu name="РасчетныеСчетаНомерСчетаКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="РасчетныеСчетаНомерСчетаРасширеннаяПодсказка" id="101"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="102">
+			<Type>
+				<v8:Type>cfg:CatalogObject.Контрагенты</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

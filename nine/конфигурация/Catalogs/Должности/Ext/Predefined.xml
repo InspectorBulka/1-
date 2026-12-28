@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="afc8a90d-51d4-402f-ba23-22b04b2ad185">
+		<Name>Директор</Name>
+		<Code>900000001</Code>
+		<Description>Исполнительный директор</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="7f7c788d-7fca-45f4-b82e-60be85d8ecc4">
+		<Name>Бухгалтер</Name>
+		<Code>900000002</Code>
+		<Description>Главный бухгалтер</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="d2d671e6-8516-49aa-b743-0ca2738109af">
+		<Name>Продавец</Name>
+		<Code>900000003</Code>
+		<Description>Продавец</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="c67677a4-994b-4450-8e81-875e502842eb">
+		<Name>Кладовщик</Name>
+		<Code>900000004</Code>
+		<Description>Кладовщик</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

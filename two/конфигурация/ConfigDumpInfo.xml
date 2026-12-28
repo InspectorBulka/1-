@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Должности" id="1191d883-84a0-416b-ae6d-6bc3ddf1654a" configVersion="673c391cab60d4428c9a89c4c755173c00000000"/>
+		<Metadata name="Catalog.Должности.ObjectModule" id="1191d883-84a0-416b-ae6d-6bc3ddf1654a.0" configVersion="3dfaeae6d44c924a98337ce008c69a0800000000"/>
+		<Metadata name="Catalog.Номенклатура" id="4a673bba-b9d8-4267-bbc8-436a04cc808f" configVersion="1ce37c2519ddef4e89cd27b927b07a7f00000000">
+			<Metadata name="Catalog.Номенклатура.Attribute.ВидНоменклатуры" id="3987261a-428e-430a-937a-3396c2a502f2"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.Цвет" id="7bde7b02-f6a0-4d30-a86e-6585c24c91fd"/>
+			<Metadata name="Catalog.Номенклатура.Attribute.ПолноеНаименование" id="d6de436c-8dc7-4187-80a8-f3367d10b904"/>
+		</Metadata>
+		<Metadata name="Catalog.Сотрудники" id="990daa82-c813-4888-8375-136bb2ab56e2" configVersion="24293bfd8e475a4581ecb1f32fdba50700000000">
+			<Metadata name="Catalog.Сотрудники.Attribute.ДатаПриемаНаРаботу" id="3ff31d2d-34c9-4d72-984f-62a47b0a1054"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.Должность" id="88e5060b-e0c2-4d95-ab41-9cfb2749f51f"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.ВидЗанятости" id="b3988022-eb64-452e-91aa-bedbb6119b44"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.УдаленнаяРабота" id="d8973f0f-f409-44b2-9cd3-d819d2755fd4"/>
+		</Metadata>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента" id="cb67e8e6-4274-47d3-9172-6fd943a3f1f2" configVersion="74d0f2b85b06894a9ec636af75693c8100000000"/>
+		<Metadata name="Catalog.Сотрудники.Form.ФормаЭлемента.Form" id="cb67e8e6-4274-47d3-9172-6fd943a3f1f2.0" configVersion="2ba778d3b8481a4090909f7483d01bad00000000"/>
+		<Metadata name="Catalog.Сотрудники.ObjectModule" id="990daa82-c813-4888-8375-136bb2ab56e2.0" configVersion="ede5c9f8b43a594787fe2b7fa49c79a400000000"/>
+		<Metadata name="Configuration.Конфигурация_ПР2_Ломакин_АО" id="f7e93723-be0c-4969-9eaa-1e1f98fdaff2" configVersion="1dcc1f465df13d41b59e5d5f76f3c77d00000000"/>
+		<Metadata name="Enum.ВидЗанятости" id="fe367334-62d0-4b43-a916-f854721898ff" configVersion="80ab8d8082918b4e99f3ef102710455800000000">
+			<Metadata name="Enum.ВидЗанятости.EnumValue.ЧастичнаяЗанятость" id="501aea2a-ef3e-4507-b63b-a53954fa606d"/>
+			<Metadata name="Enum.ВидЗанятости.EnumValue.ПолнаяЗанятость" id="741f1e4b-4d1a-4353-8d34-0e951306ea17"/>
+		</Metadata>
+		<Metadata name="Enum.ВидЗанятости.ManagerModule" id="fe367334-62d0-4b43-a916-f854721898ff.0" configVersion="9f715298a25f564080ee444c7fc5344500000000"/>
+		<Metadata name="Enum.ВидНоменклатуры" id="1aeb8b44-ccb8-404c-9e83-d71752ec64a2" configVersion="330f319bf55ec349b173f9d3196d3e5800000000">
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.Услуга" id="1a18a574-42f6-4e2e-949e-35b06b321786"/>
+			<Metadata name="Enum.ВидНоменклатуры.EnumValue.Товар" id="b871abc4-4e86-4245-8ca8-398bd88cdfbf"/>
+		</Metadata>
+		<Metadata name="Enum.Цвета" id="6da6b24a-eb85-4117-bd7f-ed49f1112625" configVersion="aa4d88eed91ab047b8d963f543c38b1a00000000">
+			<Metadata name="Enum.Цвета.EnumValue.Фиолетовый" id="33d9518d-020a-44e9-ada2-cd6ff7e4f309"/>
+			<Metadata name="Enum.Цвета.EnumValue.Зеленый" id="5a115606-7a71-40ec-9a1a-d7d9aeded610"/>
+			<Metadata name="Enum.Цвета.EnumValue.Желтый" id="7066c29d-a6c3-4e45-8810-fb1d203e6245"/>
+			<Metadata name="Enum.Цвета.EnumValue.Синий" id="9286d604-ecbc-4021-85d2-85324128fe09"/>
+			<Metadata name="Enum.Цвета.EnumValue.Красный" id="cb11f719-ae37-465f-ad04-31c23985ebc3"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="4b87fcda-2b29-4fd2-bb70-86d14a8b1555" configVersion="77ffe32802b0064abf9377b42da751a200000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
